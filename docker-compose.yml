@@ -1,0 +1,9 @@
+services:
+  node:
+    image: node:latest
+    command: npm run dev -- --host 0.0.0.0
+    working_dir: /demo
+    ports:
+      - 5173:5173
+    volumes:
+      - ./demo/:/demo
